@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #FFC107;
+  --brand-primary-dark: #E0A800;
+}
+
+@theme {
+  --font-sans: 'Cairo', ui-sans-serif, system-ui, sans-serif;
+  --color-primary: var(--brand-primary);
+  --color-primary-dark: var(--brand-primary-dark);
+  --color-dark: #111111;
+  --color-light-gray: #F5F5F5;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: var(--color-light-gray);
+  color: var(--color-dark);
+}
